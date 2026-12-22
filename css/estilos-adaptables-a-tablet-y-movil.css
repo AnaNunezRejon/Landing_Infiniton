@@ -1,0 +1,498 @@
+@media (min-width:1440px) {
+    .contenedor-central {
+        width: min(1440px, 100%)
+    }
+}
+
+@media (max-width:1024px) {
+    .cabecera-fija nav {
+        display: none
+    }
+
+    .fila-de-tarjetas-de-conservacion {
+        grid-template-columns: repeat(3, minmax(240px, 1fr));
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 8px
+    }
+
+    .tarjeta-de-conservacion {
+        scroll-snap-align: start
+    }
+
+    .pie-de-pagina .cuadricula-del-pie-de-pagina {
+        grid-template-columns: 1fr 1fr
+    }
+}
+
+@media (max-width:700px) {
+    .carrusel-de-presentacion {
+        height: 100svh
+    }
+
+    .lienzo-de-imagenes {
+        aspect-ratio: 3/4
+    }
+
+    .fila-de-tarjetas-de-conservacion .lienzo-de-imagenes {
+        aspect-ratio: 4/5
+    }
+
+    .fila-de-tarjetas-de-conservacion {
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: 82%;
+        margin-right: calc(var(--margen-lateral-de-pagina)*-1);
+        padding-right: var(--margen-lateral-de-pagina)
+    }
+
+    .cabecera-de-la-seccion-conservacion {
+        align-items: stretch
+    }
+
+    dl {
+        grid-template-columns: 1fr;
+        gap: .2rem
+    }
+
+    dd {
+        margin-bottom: .8rem
+    }
+
+    .pie-de-pagina .cuadricula-del-pie-de-pagina {
+        grid-template-columns: 1fr
+    }
+
+    .indicadores-del-carrusel {
+        right: 10px
+    }
+
+    .boton-flotante-descubrir-producto {
+        padding: .5rem .85rem;
+        font-size: .78rem
+    }
+
+    .bloque-de-seccion {
+        padding-bottom: calc(64px + 24px)
+    }
+}
+
+@media (max-width:1024px) {
+    .cuadricula-de-caracteristicas {
+        grid-template-columns: 1fr
+    }
+
+    .imagen-del-frigorifico-en-caracteristicas {
+        margin-top: 0;
+        max-width: 260px;
+        justify-self: center
+    }
+}
+
+@media (max-width:700px) {
+    .texto-sobre-la-imagen {
+        top: auto;
+        bottom: calc(28px + env(safe-area-inset-bottom));
+        transform: none
+    }
+
+    .palabra-desliza-del-interruptor {
+        max-width: 9.5rem
+    }
+
+    .seccion-boletin .interruptor-hogar-tecnologia {
+        margin-top: 0
+    }
+}
+
+@media (max-width:1024px) {
+    .imagen-del-frigorifico-en-caracteristicas {
+        order: -1;
+        max-width: 230px;
+        margin-top: calc(-1*var(--tamano-de-la-palabra-infiniton) - 10px)
+    }
+}
+
+@media (max-width:700px) {
+    .capa-degradada-para-legibilidad::before {
+        background: linear-gradient(0deg, rgba(244, 232, 214, .9), rgba(244, 232, 214, .55) 45%, transparent 75%)
+    }
+
+    .capa-degradada-para-legibilidad::after {
+        background: linear-gradient(0deg, rgba(8, 12, 18, .8), rgba(8, 12, 18, .45) 45%, transparent 75%)
+    }
+
+    .cuadricula-de-caracteristicas {
+        padding-top: calc(var(--tamano-de-la-palabra-infiniton) + 20px)
+    }
+
+    .palabra-desliza-del-interruptor {
+        font-size: .9rem
+    }
+}
+
+@media (max-width:1024px) {
+    .seccion-caracteristicas {
+        --alto-del-frigorifico: calc(min(70vw, 280px)*2.15)
+    }
+
+    .imagen-del-frigorifico-en-caracteristicas {
+        order: -1;
+        margin-top: 0
+    }
+
+    .imagen-del-frigorifico-en-caracteristicas img {
+        height: auto;
+        width: min(70vw, 280px)
+    }
+
+    .cuadricula-de-caracteristicas {
+        grid-template-columns: 1fr;
+        padding-top: 0;
+        align-items: start
+    }
+}
+
+@media (max-width:1024px) {
+    .cuadricula-del-puzle {
+        grid-template-columns: 1fr
+    }
+
+    .seccion-puzle .texto-lateral-del-puzle,
+    .cuadricula-del-puzle .texto-lateral-del-puzle:last-child {
+        text-align: center;
+        margin: 0 auto
+    }
+
+    .cuadricula-del-puzle .tablero-del-puzle {
+        order: -1
+    }
+}
+
+@media (max-width:700px) {
+    .fila-de-tarjetas-de-conservacion .lienzo-de-imagenes {
+        aspect-ratio: 4/5
+    }
+
+    .boton-deslizador-del-interruptor {
+        width: 148px
+    }
+
+    [data-modo=tecnologia] .bola-del-interruptor {
+        transform: translateX(102px)
+    }
+
+    .punto-interactivo-con-mas {
+        width: 42px;
+        height: 42px;
+        margin: -21px 0 0 -21px
+    }
+
+    .seccion-boletin.seccion-parallax {
+        min-height: 100svh
+    }
+}
+
+@media (max-width:1024px) {
+    .cuadricula-de-caracteristicas {
+        row-gap: clamp(40px, 9vw, 64px)
+    }
+
+    .cuadricula-del-puzle {
+        row-gap: clamp(36px, 8vw, 56px)
+    }
+}
+
+@media (max-width:700px) {
+    #seccion-conservacion .fila-de-tarjetas-de-conservacion .lienzo-de-imagenes {
+        aspect-ratio: auto
+    }
+
+    #seccion-conservacion .fila-de-tarjetas-de-conservacion {
+        grid-auto-columns: 80%
+    }
+
+    .tablero-del-puzle {
+        margin-bottom: 8px
+    }
+}
+
+@media (max-width:700px) {
+    .boton-flotante-descubrir-producto {
+        right: max(18px, env(safe-area-inset-right));
+        bottom: calc(18px + env(safe-area-inset-bottom))
+    }
+
+    .informacion-del-punto .imagen-informacion-punto {
+        display: none
+    }
+
+    .diapositiva-de-puntos-interactivos .texto-sobre-la-imagen {
+        bottom: calc(76px + env(safe-area-inset-bottom))
+    }
+
+    .informacion-del-punto h3 {
+        font-size: 1.5rem;
+        margin-bottom: .5rem
+    }
+
+    .informacion-del-punto p,
+    .diapositiva-de-puntos-interactivos .introduccion-de-los-puntos-interactivos p {
+        font-size: .92rem;
+        line-height: 1.5
+    }
+}
+
+@media (max-width:1024px) {
+    .cuadricula-de-caracteristicas {
+        grid-template-rows: auto
+    }
+
+    .bloque-de-texto-de-caracteristicas,
+    .imagen-del-frigorifico-en-caracteristicas {
+        grid-row: auto;
+        grid-column: 1
+    }
+
+    .bloque-de-texto-de-caracteristicas {
+        align-self: start
+    }
+
+    .seccion-caracteristicas .desplegables-de-caracteristicas {
+        grid-column: 1;
+        grid-row: auto;
+        margin-top: 0
+    }
+}
+
+@media (max-width:700px) {
+    .seccion-boletin .fila-campo-de-texto-y-boton {
+        flex-wrap: wrap
+    }
+
+    .seccion-boletin input {
+        flex: 1 1 100%
+    }
+
+    .seccion-boletin .fila-campo-de-texto-y-boton button {
+        flex: 1 1 100%
+    }
+}
+
+/* ===================== IMÁGENES COMPLETAS DE LOS PUNTOS Y TARJETAS DE IGUAL ALTURA ===================== */
+/* Conservación en tablet: columnas más anchas y menos altas */
+@media (min-width:701px) and (max-width:1100px) {
+    #seccion-conservacion {
+        height: auto;
+        min-height: 0;
+        padding: clamp(72px, 9vw, 110px) 0 clamp(40px, 6vw, 72px)
+    }
+
+    #seccion-conservacion .contenedor-central {
+        height: auto
+    }
+
+    #seccion-conservacion .fila-de-tarjetas-de-conservacion {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: auto auto;
+        overflow: visible;
+        scroll-snap-type: none;
+        padding-bottom: 0
+    }
+
+    #seccion-conservacion .fila-de-tarjetas-de-conservacion .lienzo-de-imagenes {
+        flex: none;
+        aspect-ratio: 1/1
+    }
+}
+
+/* Características y puzle: en tablet vertical se componen como en móvil */
+@media (orientation:portrait) and (max-width:1100px) {
+    .seccion-caracteristicas {
+        --alto-del-frigorifico: calc(min(70vw, 280px)*2.15)
+    }
+
+    .imagen-del-frigorifico-en-caracteristicas {
+        order: -1;
+        margin-top: 0;
+        max-width: none;
+        justify-self: center
+    }
+
+    .imagen-del-frigorifico-en-caracteristicas img {
+        height: auto;
+        width: min(70vw, 280px)
+    }
+
+    .cuadricula-de-caracteristicas {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        padding-top: 0;
+        align-items: start;
+        row-gap: clamp(40px, 9vw, 64px)
+    }
+
+    .bloque-de-texto-de-caracteristicas,
+    .imagen-del-frigorifico-en-caracteristicas {
+        grid-row: auto;
+        grid-column: 1
+    }
+
+    .bloque-de-texto-de-caracteristicas {
+        align-self: start
+    }
+
+    .seccion-caracteristicas .desplegables-de-caracteristicas {
+        grid-column: 1;
+        grid-row: auto;
+        margin-top: 0
+    }
+
+    .cuadricula-del-puzle {
+        grid-template-columns: 1fr;
+        row-gap: clamp(36px, 8vw, 56px)
+    }
+
+    .seccion-puzle .texto-lateral-del-puzle,
+    .cuadricula-del-puzle .texto-lateral-del-puzle:last-child {
+        text-align: center;
+        margin: 0 auto
+    }
+
+    .cuadricula-del-puzle .tablero-del-puzle {
+        order: -1
+    }
+}
+
+/* Silencio en casa en móvil: se ve más imagen */
+@media (max-width:700px) {
+    #seccion-silencio-en-casa .capa-de-imagen.imagen-modo-hogar img {
+        object-position: 72% 50%
+    }
+
+    #seccion-silencio-en-casa .capa-de-imagen.imagen-modo-tecnologia img {
+        object-position: 80% 50%
+    }
+
+    #seccion-silencio-en-casa .capa-degradada-para-legibilidad::before {
+        background: linear-gradient(0deg, rgba(244, 232, 214, .9), rgba(244, 232, 214, .55) 30%, transparent 54%)
+    }
+
+    #seccion-silencio-en-casa .capa-degradada-para-legibilidad::after {
+        background: linear-gradient(0deg, rgba(8, 12, 18, .88), rgba(8, 12, 18, .5) 30%, transparent 54%)
+    }
+
+    #seccion-silencio-en-casa h2 {
+        font-size: 1.65rem;
+        margin-bottom: .4rem
+    }
+
+    #seccion-silencio-en-casa p {
+        font-size: .86rem;
+        line-height: 1.45
+    }
+
+    #seccion-silencio-en-casa .interruptor-hogar-tecnologia {
+        margin-top: 1rem
+    }
+}
+
+
+/* ===================== CABECERA EN TABLET Y MÓVIL: MENÚ Y CARRITO SIEMPRE VISIBLES ===================== */
+@media (max-width:1100px) {
+    .cabecera-fija nav {
+        display: flex;
+        gap: 1.1rem;
+        font-size: .85rem
+    }
+}
+
+@media (max-width:700px) {
+    .cabecera-fija nav {
+        gap: .8rem;
+        font-size: .78rem
+    }
+
+    .imagen-logotipo {
+        height: 13px
+    }
+}
+
+/* ===================== TABLET VERTICAL Y MÓVIL: TEXTO ABAJO A LA IZQUIERDA Y SILENCIO ===================== */
+@media (max-width:1100px) and (orientation:portrait) {
+    .texto-sobre-la-imagen {
+        top: auto;
+        transform: none;
+        bottom: calc(max(28px, var(--margen-lateral-de-pagina)) + env(safe-area-inset-bottom));
+        width: min(520px, calc(100% - 2*var(--margen-lateral-de-pagina)))
+    }
+
+    .capa-degradada-para-legibilidad::before {
+        background: linear-gradient(0deg, rgba(244, 232, 214, .92), rgba(244, 232, 214, .6) 40%, transparent 72%)
+    }
+
+    .capa-degradada-para-legibilidad::after {
+        background: linear-gradient(0deg, rgba(8, 12, 18, .84), rgba(8, 12, 18, .5) 40%, transparent 72%)
+    }
+
+    #seccion-silencio-en-casa .imagen-modo-hogar img {
+        object-position: 72% 50%
+    }
+
+    #seccion-silencio-en-casa .imagen-modo-tecnologia img {
+        object-position: 95% 50%
+    }
+
+    /* capa azul semitransparente entre la imagen y el texto de «Clase E · 290 kWh/año» */
+    #seccion-silencio-en-casa .capa-degradada-para-legibilidad::after {
+        background: linear-gradient(0deg, rgba(6, 36, 88, .94), rgba(8, 52, 112, .68) 36%, rgba(10, 70, 140, .22) 62%, transparent 84%)
+    }
+}
+
+@media (max-width:700px) {
+    #seccion-silencio-en-casa .imagen-modo-tecnologia img {
+        object-position: 94% 50%
+    }
+}
+
+/* ===================== TABLET VERTICAL: PUNTOS INTERACTIVOS Y BOTÓN FLOTANTE ===================== */
+@media (min-width:701px) and (max-width:1100px) and (orientation:portrait) {
+    .diapositiva-de-puntos-interactivos .texto-sobre-la-imagen {
+        width: auto;
+        left: clamp(24px, 5vw, 56px);
+        right: clamp(24px, 5vw, 56px)
+    }
+
+    .diapositiva-de-puntos-interactivos .introduccion-de-los-puntos-interactivos {
+        max-width: min(55%, 460px)
+    }
+
+    .diapositiva-de-puntos-interactivos .informacion-del-punto {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        column-gap: clamp(20px, 4vw, 40px);
+        align-items: end
+    }
+
+    .diapositiva-de-puntos-interactivos .textos-del-punto {
+        grid-column: 1
+    }
+
+    .diapositiva-de-puntos-interactivos .textos-del-punto p {
+        max-width: none;
+        font-size: 1rem
+    }
+
+    .diapositiva-de-puntos-interactivos .informacion-del-punto .imagen-informacion-punto {
+        grid-column: 2;
+        margin: 0 0 72px;
+        max-height: min(36dvh, 420px)
+    }
+}
+
+@media (min-width:701px) and (max-width:1100px) {
+    .boton-flotante-descubrir-producto {
+        right: max(36px, env(safe-area-inset-right));
+        bottom: calc(36px + env(safe-area-inset-bottom))
+    }
+}
